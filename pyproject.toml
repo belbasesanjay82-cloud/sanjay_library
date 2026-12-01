@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sanjay-compinterest"
+version = "0.1.0"
+description = "A small Python package for computing compound interest and final balances"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [{ name = "Sanjay Belbase" }]
+
+[project.urls]
+Homepage = "https://github.com/belbasesanjay82-cloud"
+
+[tool.setuptools.packages.find]
+where = ["src"]
